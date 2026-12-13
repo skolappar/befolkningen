@@ -90,7 +90,7 @@ const PLACES = [
   ['Grönlands inland – en tjock inlandsis', 1, 'klimat', 'Isen täcker det mesta av ön. De få som bor på Grönland bor längs kusten.'],
   ['Amazonas regnskog – tät skog och näringsfattig jord', 1, 'terräng och jord', 'Skogen är svår att ta sig fram i och jorden blir snabbt utarmad när skogen huggs ner. Relativt få bor här.'],
   ['Sibirien – lång och mycket kall vinter, marken fryst året runt', 1, 'klimat', 'Kylan och tjälen gör det svårt att odla och bygga. De flesta ryssar bor längre västerut.'],
-  ['Tibetanska högplatån – högt, kallt och tunn luft', 1, 'terräng och klimat', 'På så hög höjd är det kallt och växtsäsongen kort. Få kan odla där.'],
+  ['Tibetanska högplatån – högt, kallt och med tunn luft', 1, 'terräng och klimat', 'På så hög höjd är det kallt och växtsäsongen kort. Få kan odla där.'],
   ['Australiens inland – torrt, varmt och långt till allt', 1, 'vatten', 'Inlandet är torrt. De flesta australiensare bor längs kusterna, främst i sydost.'],
   ['Den svenska fjällvärlden – kallt, bergigt och kort sommar', 1, 'terräng och klimat', 'Branta berg, kyla och kort växtsäsong. Här finns renskötsel och turism, men få invånare.'],
   ['Norra Kanada – tundra och lång vinter', 1, 'klimat', 'Marken är frusen stora delar av året. Nästan alla kanadensare bor nära gränsen mot USA i söder.'],
